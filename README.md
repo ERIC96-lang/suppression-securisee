@@ -19,4 +19,4 @@ Le manuel complet est dans l'app : bouton **?** en bas de la barre latérale.
 
 Gratuit, pour un usage personnel et privé. Ni revente ni diffusion sans l'accord de l'éditeur. Fourni tel quel, sans garantie.
 
-© 2026 Eric KOUAKOU. Tous droits réservés.
+© 2026 Tracker Mission. Tous droits réservés.
