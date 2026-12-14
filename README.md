@@ -9,6 +9,7 @@ Tout fonctionne sur l'ordinateur : pas de compte, aucune donnée envoyée. Ce d�
 1. Télécharger l'installateur : [suppression-securisee_x64-setup.exe](https://github.com/ERIC96-lang/suppression-securisee/releases/latest/download/suppression-securisee_x64-setup.exe)
 2. L'ouvrir. Si Windows affiche « Windows a protégé votre ordinateur », cliquer sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Au premier lancement, choisir un mot de passe maître et le garder en lieu sûr : il ne peut pas être réinitialisé.
+4. Sceau s'essaie librement pendant 14 jours. Pour continuer, ouvrir **À propos** (bouton **?** ou logo), copier le **code de ce PC** et l'envoyer à l'éditeur. Coller la clé reçue au même endroit, puis cliquer sur **Activer**. La clé est personnelle et ne fonctionne que sur ce PC.
 
 Les mises à jour sont ensuite proposées dans l'app. Elles sont signées : Sceau refuse une mise à jour qui ne vient pas de son éditeur.
 
